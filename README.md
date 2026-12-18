@@ -6,7 +6,7 @@
 
 # 👨‍💻 Sujal Subedi
 
-🎓 **Full Stack Developer | React · Node.js · TypeScript · MongoDB**
+🎓 **Full Stack Developer | React · ReactNative · Node.js · TypeScript · MongoDB**
 
 📍 Kathmandu, Nepal  
 📧 sujalsubedi541@gmail.com  
@@ -78,6 +78,34 @@ A full-featured rental platform with:
 - Real-time booking and item rental system
 - Owner dashboard for listings, bookings, and earnings
 - Wishlist, cart, reviews, and rating functionality
+
+---
+
+👗 Kapada — Clothing Store Mobile App (React Native)
+A full-stack e-commerce mobile app with:
+
+* Product search with filters, sorting and pagination
+* Wishlist, cart, reviews and order tracking
+* Secure JWT authentication with rate limiting
+* Admin API to manage products, orders and coupons
+* Server-side price calculation at checkout
+* Atomic stock reservation to prevent overselling
+
+Tech: React Native (Expo), TypeScript, Node.js, Express, MongoDB
+
+---
+
+📋 Job Tracker — Application Tracking Mobile App (React Native)
+A cross-platform mobile app to organise your job search, with:
+
+* Status pipeline: Wishlist, Applied, Interview, Offer, Rejected
+* Search by company or title, with status filters and summary stats
+* Offline-first storage that works without internet
+* Add, edit and delete jobs with form validation
+* Dark mode and accessibility support
+* Unit tests with Jest
+
+Tech: React Native (Expo), JavaScript, React Navigation, AsyncStorage
 
 ---
 
