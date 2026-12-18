@@ -45,8 +45,8 @@ I focus on building scalable, secure, and performance-oriented web and mobile ap
 - **Backend:** Node.js, Express, PHP
 - **Databases:** MongoDB, MySQL, PostgreSQL
 - **Stack:** MERN (MongoDB, Express, React, Node.js)
-- **Learning:** Spring Boot, Next.js, AI-assisted development
-- 
+- **Learning:** Next.js, AI-assisted development
+  
 ### 🗄 Databases
 - MongoDB  
 - MySQL  
