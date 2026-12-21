@@ -9,7 +9,7 @@
 🎓 **Full Stack Developer | React · ReactNative · Node.js · TypeScript · MongoDB**
 
 📍 Kathmandu, Nepal  
-📧 sujalsubedi541@gmail.com  
+📧 Email: sujalsubedi541@gmail.com  
 🌐 Portfolio: https://sujalsubedixx.github.io/portfolio/  
 🚀 Live Project: https://www.sujalsubedi100.com.np/  
 
